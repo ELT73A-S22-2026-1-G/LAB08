@@ -30,7 +30,9 @@
 /* USER CODE END PTD */
 
 /* Private define ------------------------------------------------------------*/
-/* USER CODE BEGIN PD */
+#define AVG_SLOPE 2.5f
+#define V_AT_25C 0.76f
+#define V_REF_INT 1.21f
 
 /* USER CODE END PD */
 
