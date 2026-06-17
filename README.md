@@ -1,51 +1,24 @@
-# LAB08 template for ELT73A course 
-## Git commands
-How to config git
-```bash
-git config --global user.name "Your Name"
-git config --global user.email yourmail@domain.tld
-```
-It's recommended to verify that the your Git installation is not performing any transformation between LFs and CRLFs. 
+# LAB08 - Sistemas Microcontrolados
 
-```bash
-git config --global core.autocrlf false
-```
-```bash
-git config list --show-origin
-```
-How to commit updates
-```bash
-cd LAB08
-git status
-git add .
-git commit -m "My message for this commit!"
-git push
-git log
-```
+## Objetivo
+Utilizar o STM32CubeMonitor e o Node-RED para monitoramento de variáveis do STM32, com leitura do sensor interno de temperatura utilizando ADC + DMA.
 
-## LAB steps
- 
-Generate code with EXTI0, ADC1, PWM and DMA
-```bash
-LoadMX TIM2EXTI0ADC1PWMDMA TIM2EXTI0ADC1PWMDMA.txt Y
-```
-## Running STM32CubeMX in command-line mode
- - https://ruseleredu.github.io/stm32doc/docs/loadmx
+## Atividades realizadas
 
-## References
-### STM32 Arm® Cortex® MCU wiki
-- https://wiki.st.com/stm32mcu/
-  
-### MiniF4-STM32F401CEU6
-- https://github.com/WeActStudio/WeActStudio.MiniSTM32F4x1
-  
-### STM32CubeF4 MCU Firmware Package
-- https://github.com/STMicroelectronics/STM32CubeF4
-- https://github.com/STMicroelectronics/STM32Cube_MCU_Overall_Offer
+- Criação do repositório LAB08 a partir do template da disciplina
+- Importação e compilação do projeto TEMPSENSOR
+- Verificação das configurações dos periféricos ADC, DMA, GPIO e TIM2
+- Implementação da leitura ADC + DMA
+- Configuração inicial do STM32CubeMonitor
+- Criação/exportação do fluxo do STM32CubeMonitor/Node-RED
+- Organização dos arquivos do laboratório
 
-### STM32 Development Tools
-- https://www.st.com/en/development-tools/stm32cubemx.html
-- https://www.st.com/en/development-tools/stm32cubeclt.html
-- https://www.st.com/en/development-tools/stm32cubeprog.html
+## Arquivos principais
 
+- `TEMPSENSOR/`: projeto STM32
+- `flows/flow.json`: fluxo exportado do STM32CubeMonitor/Node-RED
+- `CubeMonitor/`: arquivos relacionados ao STM32CubeMonitor
 
+## Observação
+
+O projeto foi compilado com sucesso. A validação completa da aquisição em tempo real depende da placa STM32 conectada via ST-Link.
